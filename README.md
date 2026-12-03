@@ -34,8 +34,8 @@ A continuación se muestra el listado completo de prácticas. Haz clic en cada u
 | **02** | **Seguidor de Línea F1** | Control de trayectoria y estabilidad mediante PID en circuito. | 🟢 Completada | [Ver memoria](./p2_follow_line/README.md) |
 | **03** | **Evasor de obstáculos F1** | Navegación local evadiendo obstáculos con algoritmo VFF | 🟢 Completada | [Ver memoria](./p3_obstacle_avoidance/README.md) |
 | **04** | **Navegador global con TeleTaxi** | Navegación global implementando un algoritmo GPP | 🟢 Completada | [Ver memoria](./p4_global_navigation/README.md) |
-| **05** | **Mapeo de almacén industrial** | Construcción de un mapa de ocupación probabilístico con un sensor laser y autolocalización | ⏳ En progreso | [Ver memoria](./p5_laser_mapping/README.md) |
-| **06** | **Práctica 6** | [Breve descripción de la práctica 6] | 🔴 Pendiente | [Ver memoria](./p6/README.md) |
+| **05** | **Mapeo de almacén industrial** | Construcción de un mapa de ocupación probabilístico con un sensor laser y autolocalización | 🟢 Completada | [Ver memoria](./p5_laser_mapping/README.md) |
+| **06** | **Localización de un robot usando el algoritmo de MonteCarlo adaptativo** | Programar un robot equipado con un laser y odometría para que se autolocalice | ⏳ En progreso | [Ver memoria](./p6_laser_loc/README.md) |
 
 ---
 
@@ -64,10 +64,10 @@ A continuación se muestra el listado completo de prácticas. Haz clic en cada u
 ### Práctica 5: Mapeo de almacén industrial
 > *Mapeo de un mapa de ocupación probabilística en forma de rejilla, a través de un sensor laser y autolocalización*
 
-![P5](./docs/p5/p5_demo.gif)
+![P5](./docs/p5/p5_low_noise.gif)
 
-### Práctica 6: 
-> *[Breve descripción de la práctica 6]*
+### Práctica 6: Localización de un robot
+> *Implementación de un algoritmo de autolocalización probabilística Montecarlo adaptativo para conseguir una aspiradora autolocalizable*
 
 ![P6](./docs/p6/p6_demo.gif)
 
